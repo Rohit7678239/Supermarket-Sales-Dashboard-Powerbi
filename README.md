@@ -8,9 +8,9 @@ A sales dashboard for a supermarket shop built in Power BI. This is a learning p
 
 ## Key Metrics
 
-- Total Sales: 8K
-- Total Profit: 1K
-- Profit %: 23%
+- Total Sales: 105K
+- Total Profit: 19K
+- Profit %: 21%
 
 ## Dashboard Features
 
@@ -35,6 +35,7 @@ A sales dashboard for a supermarket shop built in Power BI. This is a learning p
 - July had sales of 13K, profit of 2K and a margin of 17%, lower than November on all three.
 - In November, Category02 and Category04 led sales. In July, Category02 and Category05 were on top.
 - These figures are filtered to Direct Sales and Cash payments only.
+- - Note: The November and July figures above are a filtered comparison (Direct Sales and Cash only), so they differ from the overall totals shown in Key Metrics.
 
 ## Author
 
